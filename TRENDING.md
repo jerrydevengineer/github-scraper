@@ -1,22 +1,23 @@
-# Top Trending Java Repositories - 2026-12-20
+# Top Trending Java Repositories - 2026-12-21
 
 | Rank | Name | Stars | Description |
 |------|------|-------|-------------|
-| 1 | [unitycatalog / unitycatalog](https://github.com/unitycatalog/unitycatalog) | 4,249 | Open, Multi-modal Catalog for Data & AI |
-| 2 | [hxreborn / morphe-patches](https://github.com/hxreborn/morphe-patches) | 795 | 🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe. |
-| 3 | [aleixrodriala / newtube](https://github.com/aleixrodriala/newtube) | 1,265 | SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in. |
-| 4 | [keycloak / keycloak](https://github.com/keycloak/keycloak) | 38,464 | Open Source Identity and Access Management For Modern Applications and Services |
-| 5 | [spring-projects / spring-boot](https://github.com/spring-projects/spring-boot) | 82,019 | Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss. |
-| 6 | [kunal-kushwaha / DSA-Bootcamp-Java](https://github.com/kunal-kushwaha/DSA-Bootcamp-Java) | 24,303 | This repository consists of the code samples, assignments, and notes for the Java data structures & algorithms + interview preparation bootcamp of WeMakeDevs. |
-| 7 | [halo-dev / halo](https://github.com/halo-dev/halo) | 40,757 | Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。 |
-| 8 | [iflytek / skillhub](https://github.com/iflytek/skillhub) | 5,583 | Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy on-premise with Docker or Kubernetes. |
-| 9 | [jeecgboot / JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 48,843 | 一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型 |
-| 10 | [jeequan / jeepay](https://github.com/jeequan/jeepay) | 6,706 | Jeepay是一套适合互联网企业使用的开源支付系统，支持多渠道服务商和普通商户模式。已对接微信支付，支付宝，云闪付官方接口，支持聚合码支付。 |
-| 11 | [bazelbuild / bazel](https://github.com/bazelbuild/bazel) | 26,225 | a fast, scalable, multi-language and extensible build system |
-| 12 | [tlaplus / tlaplus](https://github.com/tlaplus/tlaplus) | 3,463 | TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+. |
-| 13 | [google / adk-java](https://github.com/google/adk-java) | 1,817 | An open-source, code-first Java toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. |
-| 14 | [DependencyTrack / dependency-track](https://github.com/DependencyTrack/dependency-track) | 4,640 | Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain. |
-| 15 | [HMCL-dev / HMCL](https://github.com/HMCL-dev/HMCL) | 11,250 | A Minecraft Launcher which is multi-functional, cross-platform and popular |
-| 16 | [open-metadata / OpenMetadata](https://github.com/open-metadata/OpenMetadata) | 16,122 | The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents. |
-| 17 | [cryptomator / cryptomator](https://github.com/cryptomator/cryptomator) | 16,736 | Cryptomator for Windows, macOS, and Linux: Secure client-side encryption for your cloud storage, ensuring privacy and control over your data. |
-| 18 | [ClickHouse / clickhouse-java](https://github.com/ClickHouse/clickhouse-java) | 1,639 | ClickHouse Java Clients & JDBC Driver |
+| 1 | [HMCL-dev / HMCL](https://github.com/HMCL-dev/HMCL) | 11,266 | A Minecraft Launcher which is multi-functional, cross-platform and popular |
+| 2 | [unitycatalog / unitycatalog](https://github.com/unitycatalog/unitycatalog) | 4,331 | Open, Multi-modal Catalog for Data & AI |
+| 3 | [opendataloader-project / opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) | 30,722 | PDF Parser for AI-ready data. Open-source. |
+| 4 | [yuliskov / SmartTube](https://github.com/yuliskov/SmartTube) | 37,414 | Browse media content with your own rules on Android TV |
+| 5 | [tlaplus / tlaplus](https://github.com/tlaplus/tlaplus) | 3,482 | TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+. |
+| 6 | [TheAlgorithms / Java](https://github.com/TheAlgorithms/Java) | 67,617 | All Algorithms implemented in Java |
+| 7 | [yashoncode / meetube](https://github.com/yashoncode/meetube) | 724 | MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto. |
+| 8 | [FCL-Team / FoldCraftLauncher](https://github.com/FCL-Team/FoldCraftLauncher) | 5,423 | Fold Craft Launcher, an Android Minecraft : Java Edition launcher. |
+| 9 | [appdevforall / CodeOnTheGo](https://github.com/appdevforall/CodeOnTheGo) | 778 | Code on the Go is an IDE that lets you build Android apps on Android phones, without a laptop computer and without Internet access. Code on the Go is a project of App Dev for All. |
+| 10 | [RikkaApps / Shizuku-API](https://github.com/RikkaApps/Shizuku-API) | 2,975 | The API and the developer guide for Shizuku and Sui. |
+| 11 | [termux / termux-app](https://github.com/termux/termux-app) | 67,551 | Termux - a terminal emulator application for Android OS extendible by variety of packages. |
+| 12 | [Anuken / Mindustry](https://github.com/Anuken/Mindustry) | 30,196 | The automation tower defense RTS |
+| 13 | [PojavLauncherTeam / PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher) | 9,597 | A Minecraft: Java Edition Launcher for Android and iOS based on Boardwalk. Succeeded by https://github.com/AngelAuraMC/Amethyst-Android |
+| 14 | [apache / nullaway](https://github.com/apache/nullaway) | 4,154 | A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead |
+| 15 | [LawnchairLauncher / lawnchair](https://github.com/LawnchairLauncher/lawnchair) | 14,236 | No clever tagline needed. |
+| 16 | [GTNewHorizons / GT5-Unofficial](https://github.com/GTNewHorizons/GT5-Unofficial) | 193 | Decompiled and modified version of GT5.07.07 |
+| 17 | [jenkinsci / jenkins](https://github.com/jenkinsci/jenkins) | 26,862 | Jenkins automation server |
+| 18 | [elastic / elasticsearch](https://github.com/elastic/elasticsearch) | 79,629 | Free and Open Source, Distributed, RESTful Search Engine |
+| 19 | [moonlight-stream / moonlight-android](https://github.com/moonlight-stream/moonlight-android) | 7,872 | GameStream client for Android |
