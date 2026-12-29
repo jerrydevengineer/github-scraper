@@ -1,26 +1,25 @@
-# Top Trending Java Repositories - 2026-12-28
+# Top Trending Java Repositories - 2026-12-29
 
 | Rank | Name | Stars | Description |
 |------|------|-------|-------------|
-| 1 | [apache / pulsar](https://github.com/apache/pulsar) | 15,425 | Apache Pulsar - distributed pub-sub messaging system |
-| 2 | [MostafaXS1 / artcraft-android](https://github.com/MostafaXS1/artcraft-android) | 1,449 | No description available. |
-| 3 | [MorpheApp / morphe-patches](https://github.com/MorpheApp/morphe-patches) | 5,919 | Morphe Patches |
-| 4 | [jenkinsci / jenkins](https://github.com/jenkinsci/jenkins) | 26,872 | Jenkins automation server |
-| 5 | [languagetool-org / languagetool](https://github.com/languagetool-org/languagetool) | 15,420 | Style and Grammar Checker for 25+ Languages |
-| 6 | [FCL-Team / FoldCraftLauncher](https://github.com/FCL-Team/FoldCraftLauncher) | 5,464 | Fold Craft Launcher, an Android Minecraft : Java Edition launcher. |
-| 7 | [AndroidIDEOfficial / AndroidIDE](https://github.com/AndroidIDEOfficial/AndroidIDE) | 3,623 | AndroidIDE is an IDE for Android to develop full featured Android apps. |
-| 8 | [microsoft / typespec](https://github.com/microsoft/typespec) | 5,993 | No description available. |
-| 9 | [apache / skywalking](https://github.com/apache/skywalking) | 25,052 | APM, Application Performance Monitoring System |
-| 10 | [crimera / piko](https://github.com/crimera/piko) | 6,488 | morphe patches for twitter and instagram |
-| 11 | [apache / shenyu](https://github.com/apache/shenyu) | 8,964 | Apache ShenYu is a Java native API Gateway for service proxy, protocol conversion and API governance. |
-| 12 | [apache / seatunnel](https://github.com/apache/seatunnel) | 9,914 | SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool. |
-| 13 | [libgdx / libgdx](https://github.com/libgdx/libgdx) | 25,694 | Desktop/Android/HTML5/iOS Java game development framework |
-| 14 | [spring-projects / spring-boot](https://github.com/spring-projects/spring-boot) | 82,155 | Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss. |
-| 15 | [ghorbelhamdi / buddy-android](https://github.com/ghorbelhamdi/buddy-android) | 764 | Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC. |
-| 16 | [apache / paimon](https://github.com/apache/paimon) | 3,480 | Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations. |
-| 17 | [openhab / openhab-addons](https://github.com/openhab/openhab-addons) | 2,065 | Add-ons for openHAB |
-| 18 | [Graylog2 / graylog2-server](https://github.com/Graylog2/graylog2-server) | 8,201 | Free and open log management |
-| 19 | [ReChronoRain / HyperCeiler](https://github.com/ReChronoRain/HyperCeiler) | 6,058 | HyperOS enhancement module - Make HyperOS Great Again! |
-| 20 | [spring-projects / spring-framework](https://github.com/spring-projects/spring-framework) | 60,396 | Spring Framework |
-| 21 | [adityatandon15 / Low-Level-Design-Course](https://github.com/adityatandon15/Low-Level-Design-Course) | 1,546 | All Code of LLD Playlist |
-| 22 | [OpenAPITools / openapi-generator](https://github.com/OpenAPITools/openapi-generator) | 26,948 | OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3) |
+| 1 | [apache / hertzbeat](https://github.com/apache/hertzbeat) | 7,699 | An AI-powered next-generation open source real-time observability system. |
+| 2 | [Leviidev / Husk](https://github.com/Leviidev/Husk) | 3,915 | Run Android on iOS. Natively or Emulated. |
+| 3 | [jenkinsci / jenkins](https://github.com/jenkinsci/jenkins) | 26,879 | Jenkins automation server |
+| 4 | [apache / pulsar](https://github.com/apache/pulsar) | 15,433 | Apache Pulsar - distributed pub-sub messaging system |
+| 5 | [tlaplus / tlaplus](https://github.com/tlaplus/tlaplus) | 3,554 | TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+. |
+| 6 | [kunal-kushwaha / DSA-Bootcamp-Java](https://github.com/kunal-kushwaha/DSA-Bootcamp-Java) | 24,339 | This repository consists of the code samples, assignments, and notes for the Java data structures & algorithms + interview preparation bootcamp of WeMakeDevs. |
+| 7 | [AndreyPavlenko / Fermata](https://github.com/AndreyPavlenko/Fermata) | 1,664 | No description available. |
+| 8 | [ashishps1 / awesome-low-level-design](https://github.com/ashishps1/awesome-low-level-design) | 28,692 | Learn Low Level Design (LLD) and prepare for interviews using free resources. |
+| 9 | [RikkaApps / Sui](https://github.com/RikkaApps/Sui) | 4,538 | Modern super user interface implementation on Android. |
+| 10 | [crimera / piko](https://github.com/crimera/piko) | 6,511 | morphe patches for twitter and instagram |
+| 11 | [TeamNewPipe / NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41,694 | A libre lightweight streaming front-end for Android. |
+| 12 | [JabRef / jabref](https://github.com/JabRef/jabref) | 4,996 | Desktop app for managing BibTeX and BibLaTeX (.bib) libraries |
+| 13 | [apache / druid](https://github.com/apache/druid) | 14,112 | Apache Druid: a high performance real-time analytics database. |
+| 14 | [woheller69 / FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) | 4,017 | No description available. |
+| 15 | [apache / shenyu](https://github.com/apache/shenyu) | 8,968 | Apache ShenYu is a Java native API Gateway for service proxy, protocol conversion and API governance. |
+| 16 | [ghorbelhamdi / buddy-android](https://github.com/ghorbelhamdi/buddy-android) | 773 | Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC. |
+| 17 | [bazelbuild / bazel](https://github.com/bazelbuild/bazel) | 26,268 | a fast, scalable, multi-language and extensible build system |
+| 18 | [apache / fineract](https://github.com/apache/fineract) | 2,778 | Apache Fineract |
+| 19 | [Anuken / Mindustry](https://github.com/Anuken/Mindustry) | 30,272 | The automation tower defense RTS |
+| 20 | [ReChronoRain / HyperCeiler](https://github.com/ReChronoRain/HyperCeiler) | 6,068 | HyperOS enhancement module - Make HyperOS Great Again! |
+| 21 | [MojoLauncher / MojoLauncher](https://github.com/MojoLauncher/MojoLauncher) | 1,158 | A Minecraft: Java Edition launcher, based on PojavLauncher |
